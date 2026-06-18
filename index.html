@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahul ❤️ Riya | Wedding Invitation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="hero">
+  <div class="overlay">
+    <h1>Rahul ❤️ Riya</h1>
+    <p class="date">01 July 2026</p>
+    <div id="countdown"></div>
+  </div>
+</section>
+
+<section class="invite">
+<h2>Wedding Invitation</h2>
+<p>Together with their families, Rahul and Riya request the pleasure of your company to celebrate their wedding.</p>
+</section>
+
+<section class="events">
+<h2>Wedding Events</h2>
+<div class="grid">
+<div class="card"><h3>Baan</h3><p>27 Jun 2026</p><p>11:15 AM</p></div>
+<div class="card"><h3>Mehendi</h3><p>29 Jun 2026</p><p>7:15 PM</p></div>
+<div class="card"><h3>Bhaat</h3><p>30 Jun 2026</p><p>7:15 PM</p></div>
+<div class="card"><h3>Engagement</h3><p>30 Jun 2026</p><p>8:15 PM</p></div>
+<div class="card"><h3>Baraat Departure</h3><p>01 Jul 2026</p><p>7:15 PM</p></div>
+<div class="card"><h3>Wedding</h3><p>01 Jul 2026</p><p>Blue Sapphire Resort</p></div>
+</div>
+</section>
+
+<section class="venues">
+<h2>Venues</h2>
+<div class="grid">
+<div class="card">
+<h3>🎉 Engagement Ceremony</h3>
+<p>KR Resort, Sri Ganganagar</p>
+<a href="https://maps.app.goo.gl/bj2zZH6rFsopztEZA?g_st=aw" target="_blank">Get Directions</a>
+</div>
+<div class="card">
+<h3>💍 Wedding Ceremony</h3>
+<p>Blue Sapphire Resort, Sri Ganganagar</p>
+<a href="https://maps.app.goo.gl/SLRfomQFNCEFTGmX8?g_st=aw" target="_blank">Get Directions</a>
+</div>
+
+<div class="card">
+<h3>🏨 Stay Location</h3>
+<p>Chitalngiya Bhawan</p>
+<a href="https://maps.app.goo.gl/8Qi7oJwQrTzimRTY7?g_st=aw" target="_blank">Get Directions</a>
+</div>
+
+</div>
+</section>
+
+<section class="family">
+<h2>With Blessings Of</h2>
+<p>Smt. Shanti Devi & Late Prithvi Singh</p>
+<p>Inderjeet Singh & Poonam Choudhary</p>
+<p>Rakesh Kumar Shrivastav & Swati</p>
+</section>
+
+<script>
+const target = new Date("2026-07-01T00:00:00").getTime();
+function update(){
+ const now = new Date().getTime();
+ const diff = target - now;
+ const d = Math.max(0,Math.floor(diff/86400000));
+ const h = Math.max(0,Math.floor((diff%86400000)/3600000));
+ const m = Math.max(0,Math.floor((diff%3600000)/60000));
+ const s = Math.max(0,Math.floor((diff%60000)/1000));
+ document.getElementById('countdown').innerHTML =
+ `${d} Days ${h} Hours ${m} Minutes ${s} Seconds`;
+}
+update(); setInterval(update,1000);
+</script>
+</body>
+</html>
